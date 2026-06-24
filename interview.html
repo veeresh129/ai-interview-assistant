@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview</title>
+</head>
+<body>
+
+<h2>Interview Questions</h2>
+
+<form action="/submit" method="POST">
+
+    {% for q in questions %}
+        <p>{{ q }}</p>
+        <textarea name="{{ q }}"></textarea><br><br>
+    {% endfor %}
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
